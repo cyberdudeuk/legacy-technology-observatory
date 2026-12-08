@@ -78,4 +78,4 @@ An independent research aid. It is not an official statistic and does not repres
 
 ## How to cite
 
-Cite the archived release on Zenodo: Silva, E. *Legacy Technology Observatory*. Zenodo. [doi:10.5281/zenodo.24500735](https://doi.org/10.5281/zenodo.24500735). That DOI always points to the latest release; each release also has its own DOI. GitHub's **Cite this repository** button uses `CITATION.cff`.
+Cite the archived release on Zenodo: cyberdudeuk *Legacy Technology Observatory*. Zenodo. [doi:10.5281/zenodo.24500735](https://doi.org/10.5281/zenodo.24500735). That DOI always points to the latest release; each release also has its own DOI. GitHub's **Cite this repository** button uses `CITATION.cff`.

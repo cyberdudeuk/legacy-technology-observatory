@@ -4,8 +4,7 @@ title: "Legacy Technology Observatory"
 abstract: "An evidence portal on the old technology behind UK public services, from programming languages and mainframes to networks, devices, operational technology and encryption: where it runs, what it costs, who can maintain it, how it drives technical debt, how the public sector is moving off it, and what that means for skills and equality."
 type: software
 authors:
-  - given-names: Emanuel
-    family-names: Silva
+  - name: cyberdudeuk
     orcid: "https://orcid.org/0009-0000-5880-7219"
 repository-code: "https://github.com/cyberdudeuk/legacy-technology-observatory"
 url: "https://cyberdudeuk.github.io/legacy-technology-observatory/"
