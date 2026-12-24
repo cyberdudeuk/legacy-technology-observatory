@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+- Links to the GitHub Repos Asset Catalogue use its new address at gds-dtx.github.io. The project moved on 9 December 2026, and GitHub does not redirect published sites. `check_moved_projects`, with a negative test, fails on an old address.
+- Added `publiccode.yml`, so catalogues can read what this is and how it is licensed.
+
 ## 3.2.2 — 24 November 2026
 - Requirement R26 done: the Find and reuse code section now links to the [Public Sector Tech Hub](https://cyberdudeuk.github.io/pubsec-tech-hub/) and its app store, the third of the three linked sites.
 - Check C22 with a negative test: every link to the hub uses its published address.

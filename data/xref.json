@@ -183,72 +183,72 @@
    {
     "id": "government-digital-service",
     "github": "alphagov",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-government-digital-service"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-government-digital-service"
    },
    {
     "id": "hm-revenue-customs",
     "github": "hmrc",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-hm-revenue-customs"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-hm-revenue-customs"
    },
    {
     "id": "department-for-work-pensions",
     "github": "dwp",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-department-for-work-pensions"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-department-for-work-pensions"
    },
    {
     "id": "ministry-of-justice",
     "github": "ministryofjustice",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-ministry-of-justice"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-ministry-of-justice"
    },
    {
     "id": "home-office",
     "github": "UKHomeOffice",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-home-office"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-home-office"
    },
    {
     "id": "nhs-digital",
     "github": "nhsdigital",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-nhs-digital"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-nhs-digital"
    },
    {
     "id": "department-for-education",
     "github": "DFE-Digital",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-department-for-education"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-department-for-education"
    },
    {
     "id": "companies-house",
     "github": "companieshouse",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-companies-house"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-companies-house"
    },
    {
     "id": "office-for-national-statistics",
     "github": "ONSdigital",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-office-for-national-statistics"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-office-for-national-statistics"
    },
    {
     "id": "met-office",
     "github": "MetOffice",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-met-office"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-met-office"
    },
    {
     "id": "central-digital-and-data-office",
     "github": "co-cddo",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-central-digital-and-data-office"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-central-digital-and-data-office"
    },
    {
     "id": "driver-and-vehicle-licensing-agency",
     "github": "dvla",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-driver-and-vehicle-licensing-agency"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-driver-and-vehicle-licensing-agency"
    },
    {
     "id": "driver-and-vehicle-standards-agency",
     "github": "DVSA",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-driver-and-vehicle-standards-agency"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-driver-and-vehicle-standards-agency"
    },
    {
     "id": "department-for-environment-food-rural-affairs",
     "github": "Defra",
-    "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/#org-department-for-environment-food-rural-affairs"
+    "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/#org-department-for-environment-food-rural-affairs"
    }
   ],
   "views": [
@@ -298,8 +298,8 @@
   {
    "id": "cat",
    "name": "GitHub Repos Asset Catalogue",
-   "url": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/",
-   "manifest": "https://cyberdudeuk.github.io/github-repos-asset-catalogue/data/xref.json"
+   "url": "https://gds-dtx.github.io/github-repos-asset-catalogue/",
+   "manifest": "https://gds-dtx.github.io/github-repos-asset-catalogue/data/xref.json"
   }
  ]
 }

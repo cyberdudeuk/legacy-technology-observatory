@@ -9,6 +9,7 @@ import checks  # noqa: E402
 
 BAD_HTML = """<html><head><script src="https://example.com/lib@latest.js"></script></head>
 <body><p>Write to someone@example.gov.uk at the Office of the Chief Data Officer</p>
+<a href="https://cyberdudeuk.github.io/github-repos-asset-catalogue/">Old address</a>
 <script>eval("1")</script></body></html>"""
 
 BAD_DATA = {

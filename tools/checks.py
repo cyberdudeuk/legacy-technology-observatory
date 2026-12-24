@@ -167,10 +167,19 @@ def check_json_ld(html: str, data: dict) -> list[str]:
     return []
 
 
+MOVED = re.compile(r"https://cyberdudeuk\.github\.io/(?:dam-capability-playbooks|dam-policy-explorer|dcat-ap-uk|dsit-aoc-2026|github-repos-asset-catalogue)\b")
+
+
+def check_moved_projects(html: str, data: dict) -> list[str]:
+    """Links to projects that moved to gds-dtx on 9 December 2026 use the new address: GitHub does not redirect Pages sites."""
+    return sorted({f"old address of a moved project: {u}" for u in MOVED.findall(html + json.dumps(data))})
+
+
 CHECKS = [
     check_no_emails, check_retired_names, check_sources_https, check_citations_known,
     check_registers_cited, check_unsourced_labelled, check_requirements_traced,
     check_size, check_pinned_scripts, check_no_eval, check_json_ld,
+    check_moved_projects,
 ]
 
 
