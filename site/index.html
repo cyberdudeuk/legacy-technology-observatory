@@ -1895,7 +1895,7 @@ function runChecksOn(d){const known=id=>!!d.SRC[id];const R={};
  R.C20=(d.ORGSI||[]).length>0&&(d.ORGSI||[]).every(o=>/^https:\/\//.test(o.u)&&o.b&&o.d&&o.n);
  R.C21=(d.DECIDE||[]).length>0&&(d.DECIDE||[]).every(x=>x.s.length&&x.s.every(known)&&x.fw.length&&x.fw.every(known)&&[1,2,3].includes(x.str))&&d.PRIO===true;
  R.C17=(d.LAYERS||[]).length>0&&(d.LAYERS||[]).every(x=>x.s.length&&x.s.every(known)&&x.layer&&x.date)&&(d.COSTS||[]).length>0&&(d.COSTS||[]).every(x=>x.s.length&&x.s.every(known)&&x.type&&x.v);
- R.C18=(d.XLINKS||[]).length>0&&(d.XLINKS||[]).every(u=>/^https:\/\/cyberdudeuk\.github\.io\/github-repos-asset-catalogue\/#(org-[a-z0-9-]+|legacy|reuse|practice|catalogue)$/.test(u));
+ R.C18=(d.XLINKS||[]).length>0&&(d.XLINKS||[]).every(u=>/^https:\/\/gds-dtx\.github\.io\/github-repos-asset-catalogue\/#(org-[a-z0-9-]+|legacy|reuse|practice|catalogue)$/.test(u));
 R.C22=(d.HUBLINKS||[]).length>0&&(d.HUBLINKS||[]).every(u=>/^https:\/\/cyberdudeuk\.github\.io\/pubsec-tech-hub\/(#[a-z-]+)?$/.test(u));
  R.C2=R.C2&&[...(d.CASES||[]),...(d.SCEN||[]),...(d.THEMES||[])].every(x=>(x.s||[]).every(known));
  return R}
