@@ -923,7 +923,7 @@ S85:["NCSC: Operational technology collection","https://www.ncsc.gov.uk/collecti
 S86:["DHSC: Health and Social Care Secretary bans fax machines in NHS (2018)","https://www.gov.uk/government/news/health-and-social-care-secretary-bans-fax-machines-in-nhs"],
 S87:["DHSC: Health and Social Care Secretary bans pagers from the NHS (2019)","https://www.gov.uk/government/news/health-and-social-care-secretary-bans-pagers-from-the-nhs"],
 S88:["NCSC: Timelines for migration to post-quantum cryptography","https://ncsc.gov.uk/guidance/pqc-migration-timelines"],
-S89:["GitHub Repos Asset Catalogue: Legacy and technical debt","https://cyberdudeuk.github.io/github-repos-asset-catalogue/#legacy"],
+S89:["GitHub Repos Asset Catalogue: Legacy and technical debt","https://gds-dtx.github.io/github-repos-asset-catalogue/#legacy"],
 S90:["Service Standard point 12: Make new source code open","https://www.gov.uk/service-manual/service-standard/point-12-make-new-source-code-open"],
 S91:["Technology Code of Practice: Be open and use open source","https://www.gov.uk/guidance/be-open-and-use-open-source"],
 S92:["DSIT press release: Archaic tech sees public sector miss £45 billion annual savings (Jan 2025)","https://www.gov.uk/government/news/archaic-tech-sees-public-sector-miss-45-billion-annual-savings"],
@@ -1895,7 +1895,7 @@ function runChecksOn(d){const known=id=>!!d.SRC[id];const R={};
  R.C20=(d.ORGSI||[]).length>0&&(d.ORGSI||[]).every(o=>/^https:\/\//.test(o.u)&&o.b&&o.d&&o.n);
  R.C21=(d.DECIDE||[]).length>0&&(d.DECIDE||[]).every(x=>x.s.length&&x.s.every(known)&&x.fw.length&&x.fw.every(known)&&[1,2,3].includes(x.str))&&d.PRIO===true;
  R.C17=(d.LAYERS||[]).length>0&&(d.LAYERS||[]).every(x=>x.s.length&&x.s.every(known)&&x.layer&&x.date)&&(d.COSTS||[]).length>0&&(d.COSTS||[]).every(x=>x.s.length&&x.s.every(known)&&x.type&&x.v);
- R.C18=(d.XLINKS||[]).length>0&&(d.XLINKS||[]).every(u=>/^https:\/\/cyberdudeuk\.github\.io\/github-repos-asset-catalogue\/#(org-[a-z0-9-]+|legacy|reuse|practice|catalogue)$/.test(u));
+ R.C18=(d.XLINKS||[]).length>0&&(d.XLINKS||[]).every(u=>/^https:\/\/gds-dtx\.github\.io\/github-repos-asset-catalogue\/#(org-[a-z0-9-]+|legacy|reuse|practice|catalogue)$/.test(u));
 R.C22=(d.HUBLINKS||[]).length>0&&(d.HUBLINKS||[]).every(u=>/^https:\/\/cyberdudeuk\.github\.io\/pubsec-tech-hub\/(#[a-z-]+)?$/.test(u));
  R.C2=R.C2&&[...(d.CASES||[]),...(d.SCEN||[]),...(d.THEMES||[])].every(x=>(x.s||[]).every(known));
  return R}
@@ -1947,7 +1947,7 @@ const COSTS=[
  {type:"extension",v:"£6.6m",u:"a year",l:"Running cost of the NHS's 130,000 pagers when the 2021 phase-out was set.",layer:"Security and practice",yr:"2019",s:["S87"],ev:"sourced"},
  {type:"skills",v:"£14.5bn",u:"a year",l:"Spent on contractors, who cost about three times as much as civil servants. This covers all contractors, not only those keeping legacy running.",layer:"All layers",yr:"2025",s:["S92"],ev:"sourced"}
 ];
-const CAT="https://cyberdudeuk.github.io/github-repos-asset-catalogue/";
+const CAT="https://gds-dtx.github.io/github-repos-asset-catalogue/";
 const ORG_SLUG={alphagov:"government-digital-service",hmrc:"hm-revenue-customs",dwp:"department-for-work-pensions",ministryofjustice:"ministry-of-justice",UKHomeOffice:"home-office",nhsdigital:"nhs-digital","DFE-Digital":"department-for-education",companieshouse:"companies-house",ONSdigital:"office-for-national-statistics",MetOffice:"met-office","co-cddo":"central-digital-and-data-office",dvla:"driver-and-vehicle-licensing-agency",DVSA:"driver-and-vehicle-standards-agency",Defra:"department-for-environment-food-rural-affairs"};
 const catLinks=()=>[CAT+"#legacy",CAT+"#reuse",CAT+"#practice",...ORGS.map(o=>CAT+"#org-"+ORG_SLUG[o])];
 let layerCat=store.get("lto-layer")||"all";

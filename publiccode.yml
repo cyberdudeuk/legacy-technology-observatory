@@ -1,0 +1,31 @@
+# publiccode.yml: machine-readable description for public sector software catalogues.
+# Standard: https://yml.publiccode.tools  Drafted from the README and CITATION.cff.
+# legal.license restates the repository's own licence files; it changes no licence.
+# No email address is given: contact is by the contact form only.
+publiccodeYmlVersion: '0'
+name: Legacy Technology Observatory
+url: https://github.com/cyberdudeuk/legacy-technology-observatory
+landingURL: https://cyberdudeuk.github.io/legacy-technology-observatory/
+softwareVersion: 3.2.2
+releaseDate: '2026-11-24'
+platforms:
+- web
+categories:
+- knowledge-management
+developmentStatus: development
+softwareType: standalone/web
+description:
+  en:
+    shortDescription: The old technology behind UK public services, and how to move off it.
+    longDescription: 'An evidence portal on the old technology behind UK public services, from programming languages and mainframes to networks, devices, operational technology and encryption: where it runs, what it costs, who can maintain it, how the public sector is moving off it, and what that means for skills and equality. Every figure links to a public source.'
+    documentation: https://cyberdudeuk.github.io/legacy-technology-observatory/
+legal:
+  license: MIT AND CC-BY-4.0
+maintenance:
+  type: community
+  contacts:
+  - name: Legacy Technology Observatory maintainers (contact form only)
+localisation:
+  localisationReady: false
+  availableLanguages:
+  - en

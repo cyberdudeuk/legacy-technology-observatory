@@ -9,7 +9,7 @@ from playwright.sync_api import sync_playwright
 
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://cyberdudeuk.github.io/legacy-technology-observatory/"
-CAT = "https://cyberdudeuk.github.io/github-repos-asset-catalogue/"
+CAT = "https://gds-dtx.github.io/github-repos-asset-catalogue/"
 # JSON key -> name of the record in the page
 NAMES = {"sources": "SRC", "tiles": "TILES", "findings": "FINDINGS", "languages": "LANGS", "systems": "SYS",
          "devolved_and_local": "LOCAL", "suppliers": "SUPPLIERS", "wider": "WIDER", "routes": "ROUTES", "steps": "STEPS",
